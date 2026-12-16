@@ -50,7 +50,7 @@
     <div><p class="eyebrow dark">Used cars for sale</p><h2 id="resultsTitle">Cars for Sale in Pakistan</h2></div>
     <label class="sort-label">Sort
       <select id="sortSelect">
-        <option value="featured">Featured</option><option value="priceAsc">Price: Low to High</option><option value="priceDesc">Price: High to Low</option><option value="yearDesc">Year: Newest First</option><option value="kmAsc">Mileage: Low to High</option>
+        <option value="featured">Featured</option><option value="priceAsc">Price: Low to High</option><option value="priceDesc">Price: High to Low</option><option value="yearDesc">Year: Newest First</option><option value="kmAsc">Mileage: Low to High</option><option value="yearAsc">Year: Oldest First</option><option value="kmDesc">Mileage: High to Low</option>
       </select>
     </label>
   </div>
@@ -72,7 +72,7 @@
       <label class="check-row"><input type="checkbox" id="fFavOnly"> Favourites only</label>
     </aside>
     <div>
-      <p class="results-count" id="resultsCount" role="status"></p>
+      <p class="results-count" id="resultsCount" role="status"></p><p class="form-error" id="filterError" role="alert"></p>
       <div class="car-grid" id="carGrid"></div>
       <div class="empty-state" id="emptyState" hidden>
         <h3>No cars match your search</h3><p>Try a wider budget or clear some filters.</p>
