@@ -1,40 +1,28 @@
-# CarVilla
+# CarVilla — Buy & Sell Cars in Pakistan
 
-**Get your desired car at a reasonable price.**
-
-CarVilla is a car dealership website built by **Muhammad Ahmad** — four months of work: hero section, car search, services with hover cards, a newest-cars slideshow, featured cars whose cards lift on hover and reveal their details from below, top brands, client reviews and a full footer.
+A real-life style car marketplace built with HTML, CSS and JavaScript. Browse used cars with correct variant specs and Pakistan market prices, filter and sort listings, view full car details, compare up to three cars, save favourites, calculate monthly installments, and post your own car ad.
 
 ## Features
-
-- Fixed header that darkens on scroll (logo swaps too), smooth-scroll navigation, mobile hamburger menu
-- Hero with search panel (year / make / model / body style / condition / price) that filters the featured cars
-- Services cards with lift + overlay hover animation
-- Newest Cars auto-slideshow (3s) with dot navigation and a View Details popup
-- Featured Cars: hover a card and it lifts while the name, price and description slide up from below
-- Top Brands, client testimonials, trusted-by strip
-- Newsletter subscribe with validation, social links, fully responsive (desktop → tablet → mobile)
+- Hero search (keyword, city, budget) like leading Pakistani car marketplaces
+- 31 sample listings: Suzuki, Toyota, Honda, Kia, Hyundai, MG and Changan — each with correct engine, fuel, transmission, year, mileage, city and market-based price in PKR
+- Filters: make, city, body type, fuel, transmission, price range, model year, favourites
+- Sort by price, year and mileage
+- Car detail view: full specs table, features, seller contact, EMI estimate, similar cars
+- Compare up to 3 cars side by side; favourites saved in the browser
+- EMI / car finance calculator (down payment, tenure, interest rate)
+- Sell Your Car form with validation — your ad appears in listings instantly (saved in your browser; demo marketplace, no server database yet)
+- Fully responsive, mobile menu, no horizontal scroll
 
 ## Run it
-
 Open `index.html` in a browser, or serve the folder:
-
-```bash
+```
 python -m http.server 8000
-# then visit http://localhost:8000
 ```
+Then visit http://localhost:8000
 
-The original page also lives at `html/carvilla1.0.html` (same site, same design).
+## Data & photos
+Sample listing prices follow the Pakistan used-car market (PakWheels asking-price ranges, Dec 2026). Listings are samples for demonstration — always inspect a car and verify documents before payment.
+Car photos are free-license images from Wikimedia Commons; each listing shows its photographer/license credit. Photos represent the model/generation, not the individual car.
 
-## Structure
-
-```
-index.html            ← main page (Ahmad's original design)
-html/carvilla1.0.html ← original file, kept in place
-css/stylecar.css      ← all styling, animations and hover effects
-java script/script.js ← slideshow, menu, header, search, modal, newsletter
-Assets/               ← logo, hero, featured cars, services, clients images
-```
-
-Built with plain HTML, CSS and JavaScript — no frameworks.
-
-Professional UI polish (Dec 2026): Ahmad ki asal design, animations aur hover effects barkarar rakh kar spacing, typography, card grid, responsive layout aur accessibility professional level par theek ki gayi.
+## Tech
+Vanilla HTML/CSS/JS. Listings data in `data/cars.js`, app logic in `java script/script.js`, styles in `css/stylecar.css`.
