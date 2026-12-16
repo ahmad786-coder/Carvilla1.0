@@ -1379,3 +1379,201 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
   .f-cards-container:hover .featured-cars-card{transform:translateY(-6px)}
 }
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+
+/* ============================================================
+   PROFESSIONAL UI POLISH v2 (16 Dec 2026)
+   Ahmad ki asal design, rang (#2c2e4a / #524bfc / #e10600),
+   animations, hover lift + neeche se detail — SAB waisa hi.
+   Sirf UI issues fix: grid, spacing, typography, alignment,
+   card sizes, image crop, responsive, contrast.
+   ============================================================ */
+:root{
+  --ink:#2c2e4a; --brand:#524bfc; --brand-dark:#403bd1; --accent:#e10600;
+  --muted:#5b5f73; --bg:#f7f8fa; --card:#fff; --radius:14px;
+  --shadow-sm:0 4px 14px rgba(20,22,50,.10);
+  --shadow-md:0 14px 34px rgba(20,22,50,.16);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:#22263f;line-height:1.6;background:#fff}
+::selection{background:var(--brand);color:#fff}
+/* fixed header anchor ke upar na aye */
+#backimage,#contentsection,#newcarscontainer,#FeaturedCarsContainer,#brandssection,#Clients,#footer1{scroll-margin-top:96px}
+
+/* ---------- Header / nav ---------- */
+#header{height:auto}
+#navbar{max-width:1280px;margin:0 auto;padding:12px 24px;gap:20px}
+.logo{width:auto;margin:0;flex:0 0 auto}
+.logo img{height:58px;width:auto;max-width:190px;object-fit:contain;padding:0;display:block;transition:height .3s var(--ease)}
+#header.scrolled{min-height:0}
+#header.scrolled .logo img{width:auto;height:48px;margin:0;padding:0}
+#menu{gap:clamp(18px,3vw,42px);margin:0;font-size:15px;font-weight:700;letter-spacing:.4px}
+#menu li{margin:0}
+#menu li a{color:#14162e;text-shadow:0 1px 10px rgba(255,255,255,.85);padding:8px 2px;position:relative;transition:color .25s}
+#menu li a::after{content:"";position:absolute;left:0;bottom:2px;height:3px;width:0;border-radius:3px;background:var(--brand);transition:width .3s var(--ease)}
+#menu li a:hover{color:var(--brand);opacity:1}
+#menu li a:hover::after{width:100%}
+#header.scrolled #navbar a{font-size:15px}
+#header.scrolled #menu li a{color:#fff;text-shadow:none}
+#header.scrolled #menu li a:hover{color:#b9b6ff}
+
+/* ---------- Hero ---------- */
+#backimage{height:min(94vh,780px);min-height:540px}
+#info{top:46%;word-spacing:normal;padding:0 16px}
+#info h1{font-size:clamp(30px,5.2vw,56px);font-weight:800;letter-spacing:.5px;text-wrap:balance}
+#info h2{font-weight:500;opacity:.96;margin-top:14px}
+.btn101{margin-top:30px;padding:14px 34px;font-weight:700;border-radius:10px;box-shadow:0 12px 28px rgba(82,75,252,.45);transition:transform .25s var(--ease),background .25s,box-shadow .25s}
+.btn101:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(82,75,252,.5)}
+
+/* ---------- Search panel ---------- */
+#custom-table{top:0;margin:-110px auto 0;max-width:1080px;width:calc(100% - 40px);padding:34px 36px 26px;gap:22px 28px;border-radius:16px;box-shadow:var(--shadow-md);background:#fff}
+.single-model-search h2{font-size:13px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.form-control{height:50px;padding:0 14px;border:1.5px solid #d9dbe8;border-radius:10px;font-size:15px;background:#fbfbfe;color:#22263f;transition:border-color .2s,box-shadow .2s;width:100%}
+.form-control:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(82,75,252,.15)}
+.search-button-container{margin-top:6px;flex-direction:column;align-items:center;gap:10px}
+.search-button-container button{padding:14px 52px;font-weight:700;border-radius:10px;box-shadow:0 10px 24px rgba(82,75,252,.35);transition:transform .25s var(--ease),background .25s}
+.search-button-container button:hover{transform:translateY(-2px)}
+
+/* ---------- Section rhythm + headings (ek jaisi) ---------- */
+#content-section,#new-cars-container,#Featured-Cars-Container,#brands-section,#Clients{padding:76px 20px}
+#content-section{max-width:1240px}
+#new-cars-container,#Featured-Cars-Container{background:var(--bg)}
+#Featured-Cars-Container{margin-bottom:0;box-shadow:none}
+#content-section h2,.new-cars-header h2,.featured-cars-header h2,.brands-header h2,.clients-header h3{
+  font-size:clamp(28px,4vw,40px);font-weight:800;color:var(--ink);letter-spacing:.5px;text-transform:uppercase;text-align:center;margin:0}
+.new-cars-header h5,.featured-cars-header h3,.brands-header h5{
+  font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--brand);margin:0 0 10px;text-align:center;word-spacing:normal}
+.new-cars-header,.featured-cars-header,.brands-header,.clients-header{margin:0 auto 44px;text-align:center}
+.section-rule{width:72px;height:4px;border-radius:4px;background:var(--brand);margin:18px auto 0}
+.clients-header p{max-width:720px;margin:16px auto 0;color:var(--muted);font-size:16.5px}
+
+/* ---------- Services cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1180px;margin:0 auto}
+.card{width:auto;height:430px;border-radius:var(--radius);box-shadow:var(--shadow-sm);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.card:hover{transform:translateY(-12px);box-shadow:var(--shadow-md)}
+.card img{transition:transform .6s var(--ease)}
+.card:hover img{transform:scale(1.06)}
+.card-overlay{background:linear-gradient(180deg,rgba(20,22,50,.05),rgba(20,22,50,.72));align-items:flex-end;padding-bottom:96px;transition:opacity .35s var(--ease)}
+.card-overlay h3{font-size:22px;font-weight:800;letter-spacing:.4px}
+.card-body{padding:20px 22px;background:rgba(255,255,255,.96)}
+.card-body h3{font-size:16.5px;font-weight:600;line-height:1.55;color:#33375a}
+
+/* ---------- Newest cars slideshow ---------- */
+.slideshow-container{max-width:1120px;border-radius:18px;box-shadow:var(--shadow-md)}
+.car-slide{height:clamp(360px,56vw,540px)}
+.car-info{padding:84px 44px 38px;background:linear-gradient(180deg,transparent,rgba(8,10,28,.88))}
+.car-info h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;margin-bottom:10px}
+.car-info p{max-width:660px;color:#e8eaf6;margin-bottom:12px;font-size:16px}
+.view-details{margin-top:10px;padding:12px 28px;border-radius:9px;transition:transform .25s var(--ease),background .25s}
+.view-details:hover{transform:translateY(-2px)}
+.dots-container{margin-top:26px;display:flex;justify-content:center;gap:10px}
+.dot{width:13px;height:13px;margin:0;transition:transform .25s,background .25s}
+.dot:hover{transform:scale(1.25)}
+.dot.active{transform:scale(1.2)}
+
+/* ---------- Featured cars (GRID FIX: id selector) ---------- */
+#featured-cars-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;max-width:1180px;margin:0 auto}
+.f-cards-container{min-height:392px;border-radius:var(--radius);background:#fff;box-shadow:var(--shadow-sm);transition:box-shadow .35s var(--ease)}
+.f-cards-container:hover{box-shadow:var(--shadow-md)}
+.featured-cars-card{margin:0;border-radius:var(--radius);box-shadow:none;height:100%;transition:transform .45s var(--ease)}
+.f-cards-container:hover .featured-cars-card,.f-cards-container:focus-within .featured-cars-card{transform:translateY(-52%)}
+.featured-cars-card img{width:100%;height:248px;aspect-ratio:16/10;object-fit:cover;padding:0;display:block}
+.car-spec{font-size:13.5px;color:var(--muted);padding:16px 12px;font-weight:600;letter-spacing:.2px}
+.card-description{background:#fff;padding:22px 22px 26px;transition:bottom .45s var(--ease)}
+.card-description h2{font-size:21px;font-weight:800;color:var(--ink);margin-bottom:4px}
+.card-description h4{font-size:20px;font-weight:800;color:var(--brand);margin-bottom:8px}
+.card-description p{color:var(--muted);line-height:1.6;font-size:14.5px}
+
+/* ---------- Brands ---------- */
+#brands-section{margin:0}
+.brands-container{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;max-width:1180px;margin:0 auto}
+.brand-card{width:auto;padding:34px 22px 28px;border-radius:var(--radius);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;align-items:center;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.brand-card:hover{transform:translateY(-10px);box-shadow:var(--shadow-md)}
+.brand-card h3{font-size:19px}
+.brand-card p{color:var(--muted);line-height:1.6}
+
+/* ---------- Clients ---------- */
+#Clients{padding-top:76px}
+.testimonials-container{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1180px;margin:0 auto 54px;align-items:stretch}
+.testimonial{min-width:0;max-width:none;padding:34px 28px;border-radius:var(--radius);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;align-items:center;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.testimonial:hover{transform:translateY(-10px);box-shadow:var(--shadow-md)}
+.testimonial img{width:92px;height:92px;object-fit:cover;border:4px solid #eceafd;margin-bottom:18px}
+.testimonial h4{font-size:18px;color:var(--ink)}
+.testimonial p{color:var(--muted);font-size:15px;line-height:1.7}
+.clients-logos{margin-top:0}
+.logos-container{gap:22px 44px}
+.trusted-name{font-size:20px;color:#8a8ea6}
+
+/* ---------- Footer (inline styles hata kar classes) ---------- */
+.site-footer{background:var(--ink);color:#e8eaf6;padding:70px 0 0;width:100%}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1.2fr 1.4fr;gap:44px;max-width:1240px;margin:0 auto;padding:0 24px}
+.footer-col h2{color:#fff;font-size:26px;letter-spacing:1px;margin-bottom:16px}
+.footer-col h3,#News-Letter h3{color:#fff;font-size:15px;letter-spacing:1.6px;margin-bottom:18px}
+.footer-col p,#News-Letter p{color:#c3c6dc;line-height:1.7;font-size:15px}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:11px}
+.footer-col li a,.About-footer a,#Top-Brands a{color:#c3c6dc;text-decoration:none;font-size:15px;transition:color .2s,padding-left .2s}
+.footer-col li a:hover{color:#fff;padding-left:6px}
+#Top-Brands ul{column-count:2;column-gap:26px}
+#contact-info{margin-top:18px}
+#contact-info p{margin-bottom:8px}
+#contact-info a{color:#fff;text-decoration:none;font-weight:700}
+#contact-info a:hover{color:#b9b6ff}
+#News-Letter{min-width:0;margin:0}
+#newsletter-form{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+#News-Letter input{flex:1 1 180px;width:auto;margin:0;height:50px;padding:0 16px}
+#News-Letter button{margin:0;height:50px;padding:0 24px;background:var(--brand);font-size:14px;font-weight:700;border-radius:8px;transition:background .25s,transform .25s}
+#News-Letter button:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.footer-social{display:flex;gap:12px;justify-content:center;max-width:1240px;margin:44px auto 0;padding:0 24px}
+.footer-social a{color:#e8eaf6;text-decoration:none;font-size:14px;font-weight:700;border:1.5px solid rgba(255,255,255,.28);padding:9px 20px;border-radius:999px;transition:background .25s,border-color .25s,transform .25s}
+.footer-social a:hover{background:var(--brand);border-color:var(--brand);color:#fff;transform:translateY(-2px);opacity:1}
+.footer-bottom{margin-top:34px;border-top:1px solid rgba(255,255,255,.14);padding:24px;text-align:center;color:#a9adc6;font-size:14.5px}
+.footer-bottom p{margin:2px 0}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  #featured-cars-cards{grid-template-columns:repeat(2,1fr)}
+  .brands-container{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .card:last-child{grid-column:1/-1;max-width:560px;width:100%;margin:0 auto}
+}
+@media (max-width:820px){
+  .testimonials-container{grid-template-columns:1fr;max-width:520px}
+  #custom-table{grid-template-columns:1fr 1fr;margin-top:-80px;padding:26px 22px 20px}
+  .search-button-container{grid-column:1/-1}
+}
+@media (max-width:768px){
+  #navbar{padding:10px 16px}
+  .logo img{height:48px}
+  #menu{top:68px;left:12px;right:12px;width:auto;border-radius:14px;padding:18px;gap:6px;box-shadow:var(--shadow-md)}
+  #menu li a{display:block;padding:10px 6px;font-size:16px}
+  #backimage{min-height:560px}
+  #info{top:44%}
+  #content-section,#new-cars-container,#Featured-Cars-Container,#brands-section,#Clients{padding:56px 16px}
+  .cards{grid-template-columns:1fr;max-width:440px}
+  .card{height:400px;max-width:none}
+  .car-info{padding:70px 22px 26px}
+  .car-info p{font-size:14.5px}
+  /* mobile par hover nahi hota: detail hamesha dikhe, card lift halka */
+  .f-cards-container{min-height:0}
+  .featured-cars-card{height:auto}
+  .card-description{position:static;box-shadow:none;border-top:1px solid #eef0f7}
+  .f-cards-container:hover .featured-cars-card{transform:translateY(-6px)}
+}
+@media (max-width:560px){
+  #featured-cars-cards{grid-template-columns:1fr;max-width:440px}
+  .brands-container{grid-template-columns:1fr 1fr;gap:16px}
+  .brand-card{padding:26px 14px 22px}
+  .brand-badge{width:66px;height:66px;font-size:30px}
+  .footer-grid{grid-template-columns:1fr;gap:34px}
+  #custom-table{grid-template-columns:1fr;margin-top:-64px}
+  .footer-social{flex-wrap:wrap}
+  #info h1{font-size:31px}
+  .btn101{padding:13px 28px}
+}
+@media (max-width:380px){
+  .brands-container{grid-template-columns:1fr}
+  .car-slide{height:340px}
+  .card{height:360px}
+}

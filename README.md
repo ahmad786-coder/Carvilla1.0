@@ -36,3 +36,5 @@ Assets/               ← logo, hero, featured cars, services, clients images
 ```
 
 Built with plain HTML, CSS and JavaScript — no frameworks.
+
+Professional UI polish (Dec 2026): Ahmad ki asal design, animations aur hover effects barkarar rakh kar spacing, typography, card grid, responsive layout aur accessibility professional level par theek ki gayi.
