@@ -2,20 +2,21 @@
 <html lang="en">
 
 <head>
-  <link rel="icon" href="../Assets/Logo/ChatGPT Image Apr 14, 2025, 06_35_13 PM.png">
+  <link rel="icon" href="../Assets/Logo/logoimage.png">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CarVilla1.0</title>
-  <link rel="stylesheet" href="/css/stylecar.css">
+  <title>CarVilla — Get Your Desired Car at a Reasonable Price</title>
+  <meta name="description" content="CarVilla — new and featured cars, services, top brands and client reviews.">
+  <link rel="stylesheet" href="../css/stylecar.css">
 </head>
 
 <body>
-  <div id="first page">
+  <div id="first-page">
     <header>
       <div id="header">
         <nav>
           <div id="navbar">
-            <div class="logo"><img id="logo-img" src="../Assets\Logo\logoimage-removebg-preview.png"
+            <div class="logo"><img id="logo-img" src="../Assets/Logo/logoimage-removebg-preview.png"
                 alt="Carvilla Logo"></div>
 
             <ul id="menu">
@@ -25,22 +26,20 @@
               <li><a href="#FeaturedCarsContainer">FEATURED CARS</a></li>
               <li><a href="#brandssection">BRANDS</a></li>
               <li><a href="#footer1">CONTACT</a></li>
-              <div class="menu-toggle" id="mobile-menu">
-                ☰
-              </div>
             </ul>
+            <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
           </div>
         </nav>
 
       </div>
-      <img id="backimage" src="../Assets/welcome/carvilla88bg.png">
+      <img id="backimage" src="../Assets/welcome/carvilla88bg.png" alt="CarVilla showroom">
 
       <div id="info">
-        <h1>get your desired car in resonable price</h1>
+        <h1>get your desired car in reasonable price</h1>
         <br><br>
         <h2>Find your dream car at the best price shop now...!</h2>
 
-        <button class="btn101">Contact Us</button>
+        <a class="btn101" href="#footer1">Contact Us</a>
       </div>
 
 
@@ -52,7 +51,7 @@
       <!-- Column 1 -->
       <div class="single-model-search">
         <h2>Select Year</h2>
-        <select class="form-control">
+        <select class="form-control" id="search-year">
           <option value="default">Year</option>
           <option value="2025">2025</option>
           <option value="2024">2024</option>
@@ -63,7 +62,7 @@
 
       <div class="single-model-search">
         <h2>Select Make</h2>
-        <select class="form-control">
+        <select class="form-control" id="search-make">
           <option value="default">Make</option>
           <option value="toyota">Toyota</option>
           <option value="ford">Ford</option>
@@ -74,7 +73,7 @@
 
       <div class="single-model-search">
         <h2>Select Model</h2>
-        <select class="form-control">
+        <select class="form-control" id="search-model">
           <option value="default">Model</option>
           <option value="ALTIS">ALTIS</option>
           <option value="MARK X">MARK X</option>
@@ -87,7 +86,7 @@
       <!-- Column 2 -->
       <div class="single-model-search">
         <h2>Body Style</h2>
-        <select class="form-control">
+        <select class="form-control" id="search-style">
           <option value="default">Style</option>
           <option value="sedan">Sedan</option>
           <option value="suv">SUV</option>
@@ -98,7 +97,7 @@
 
       <div class="single-model-search">
         <h2>Car Condition</h2>
-        <select class="form-control">
+        <select class="form-control" id="search-condition">
           <option value="default">Condition</option>
           <option value="used">Used</option>
           <option value="brand new">Brand New</option>
@@ -107,7 +106,7 @@
 
       <div class="single-model-search">
         <h2>Select Price</h2>
-        <select class="form-control">
+        <select class="form-control" id="search-price">
           <option value="default">Price</option>
           <option value="$41,500">$41,500</option>
           <option value="$16,605">$16,605</option>
@@ -118,7 +117,8 @@
       </div>
       <!-- Search Button -->
       <div class="search-button-container">
-        <button type="submit">Search</button>
+        <button type="button" id="search-btn">Search</button>
+        <p id="search-result" class="search-result" role="status"></p>
       </div>
     </div>
     <div id="contentsection"></div>
@@ -127,7 +127,7 @@
       <h2 style="color: black;">SERVICES</h2>
       <div class="cards">
         <div class="card">
-          <img src="https://t4.ftcdn.net/jpg/06/92/61/21/360_F_692612180_XAUFLe7Mw3Vvef8H33QudG16RWh9H0d1.jpg"
+          <img src="../Assets/Service/vecteezy_red-new-luxury-suv-compact-car-parked-in-modern-showroom-for_7790082.jpg"
             alt="Dealership of cars">
           <div class="card-overlay">
             <h3>Dealership of Cars</h3>
@@ -139,7 +139,7 @@
         </div>
 
         <div class="card">
-          <img src="https://www.shutterstock.com/image-photo/hand-mechanic-holding-car-service-600nw-2340377479.jpg"
+          <img src="../Assets/featured%20cars/car3.jpeg"
             alt="Unlimited repair warranty">
           <div class="card-overlay">
             <h3>Unlimited Repair Warranty</h3>
@@ -152,7 +152,7 @@
 
         <div class="card">
           <img
-            src="https://static.vecteezy.com/system/resources/previews/025/074/876/non_2x/protection-and-insurance-concept-car-home-and-health-preventing-and-evaluating-potential-business-investment-benefits-life-insurance-protect-your-family-and-loved-ones-from-accidents-free-photo.jpg"
+            src="../Assets/featured%20cars/car1.jpeg"
             alt="Insurance Policy">
           <div class="card-overlay">
             <h3>Insurance Policy</h3>
@@ -178,49 +178,49 @@
       <div class="slideshow-container">
         <!-- Slide 1 - Ferrari -->
         <div class="car-slide fade active">
-          <img src="../Assets/featured cars/car1.webp" alt="Ferrari 488 Superfast" class="car-image">
+          <img src="../Assets/featured%20cars/car1.webp" alt="Ferrari 488 Superfast" class="car-image">
           <div class="car-info">
             <h2>Ferrari 488 Superfast</h2>
             <p>The Ferrari 488 is a high-performance sports car produced by the Italian luxury car manufacturer
               Ferrari. It was introduced in 2015.</p>
             <p>The Ferrari 812 Superfast, which has a V12 engine.</p>
-            <a href="#" class="view-details">View Details</a>
+            <button type="button" class="view-details">View Details</button>
           </div>
         </div>
 
         <!-- Slide 2 - Porsche -->
         <div class="car-slide fade">
-          <img src="../Assets/featured cars/car3.png" alt="Porsche 911 Turbo" class="car-image">
+          <img src="../Assets/featured%20cars/car3.png" alt="Porsche 911 Turbo" class="car-image">
           <div class="car-info">
             <h2>Porsche 911 Turbo</h2>
             <p>The Porsche 911 Turbo is a high-performance sports car known for its twin-turbocharged flat-six engine
               and all-wheel drive.</p>
             <p> The top speed exceeds 320 km/h (200 mph), offering both track performance and daily drivability</p>
-            <a href="#" class="view-details">View Details</a>
+            <button type="button" class="view-details">View Details</button>
           </div>
         </div>
 
         <!-- Slide 3 - Lamborghini -->
         <div class="car-slide fade">
-          <img src="../Assets/featured cars/car2.jpg.jpg" alt="Lamborghini Huracan" class="car-image">
+          <img src="../Assets/featured%20cars/car2.jpg.jpg" alt="Lamborghini Huracan" class="car-image">
           <div class="car-info">
             <h2>Lamborghini Huracan</h2>
             <p>The Lamborghini Huracán is a high-performance V10-powered supercar introduced in 2014, succeeding the
               Gallardo. </p>
             <p> It features a 5.2-liter naturally aspirated V10 engine, producing up to 640 hp in the Huracán EVO and
               Huracán STO versions. </p>
-            <a href="#" class="view-details">View Details</a>
+            <button type="button" class="view-details">View Details</button>
           </div>
         </div>
 
         <!-- Slide 4 - McLaren -->
         <div class="car-slide fade">
-          <img src="../Assets/featured cars/car 4.png" alt="McLaren 720S" class="car-image">
+          <img src="../Assets/featured%20cars/car%204.png" alt="McLaren 720S" class="car-image">
           <div class="car-info">
             <h2>McLaren 720S</h2>
             <p>The McLaren 720S is a high-performance supercar introduced in 2017, succeeding the 650S. </p>
             <p>The 720S Spider version adds an open-top experience with the same thrilling performance. </p>
-            <a href="#" class="view-details">View Details</a>
+            <button type="button" class="view-details">View Details</button>
           </div>
         </div>
       </div>
@@ -232,8 +232,7 @@
         <span class="dot" onclick="currentSlide(4)"></span>
       </div>
     </div>
-    <script src="../java script/script.js"></script>
-    <div id="FeaturedCarsContainer"></div>
+        <div id="FeaturedCarsContainer"></div>
     <br><br><br><br>
     <div id="Featured-Cars-Container">
       <div class="featured-cars-header">
@@ -245,10 +244,10 @@
 
       <div id="featured-cars-cards">
         <!-- Card 1 -->
-        <div id="f-cards-container">
-          <div id="featured-cars-card">
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
             <img
-              src="https://di-uploads-pod7.dealerinspire.com/mercedesbenzofsandiegoredesign/uploads/2018/04/2018-Mercedes-Benz-C-Class-C-300-hub.png"
+              src="../Assets/featured%20cars/car1.webp"
               alt="Mercedes-Benz E-Class">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 255–375 HP | Automatic</p>
@@ -262,9 +261,9 @@
         </div>
 
         <!-- Card 2 -->
-        <div id="f-cards-container">
-          <div id="featured-cars-card">
-            <img src="https://www.pngplay.com/wp-content/uploads/15/Camry-Toyota-Transparent-PNG.png"
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img src="../Assets/featured%20cars/car2.jpg.jpg"
               alt="Toyota Camry">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 203–301 HP | Automatic</p>
@@ -278,10 +277,10 @@
         </div>
 
         <!-- Card 3 -->
-        <div id="f-cards-container">
-          <div id="featured-cars-card">
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
             <img
-              src="https://pictures.dealer.com/l/livermorehonda/0793/5be48bbca961897596cd28bfe999eec5x.jpg?impolicy=downsize_bkpt&w=396"
+              src="../Assets/featured%20cars/car3.png"
               alt="Honda Accord">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 192–204 HP | Automatic</p>
@@ -294,10 +293,10 @@
         </div>
 
         <!-- Card 4 -->
-        <div id="f-cards-container">
-          <div id="featured-cars-card">
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
             <img
-              src="https://cache.easifleet.com.au/http/tesla-model-3.png/d8c74f6584f524a5f1d9ec879877bfe1/tesla-model-3.webp"
+              src="../Assets/featured%20cars/car%204.png"
               alt="Tesla Model 3">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 255–382 HP | Automatic (Electric)</p>
@@ -311,9 +310,9 @@
         </div>
 
         <!-- Card 5 -->
-        <div id="f-cards-container">
-          <div id="featured-cars-card">
-            <img src="https://bmw-laxmi.com.np/assets/frontend/images/all-models/3-series/inform/cosySec1.png"
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img src="../Assets/featured%20cars/car1.jpeg"
               alt="BMW 3 Series">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 255–382 HP | Automatic</p>
@@ -326,10 +325,10 @@
         </div>
 
         <!-- Card 6 -->
-        <div id="f-cards-container">
-          <div id="featured-cars-card">
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
             <img
-              src="https://d3ogcz7gf2u1oh.cloudfront.net/dealers/1000islands/assets/2022.rav4.awd.xle.premium-lrg.png"
+              src="../Assets/featured%20cars/car3.jpeg"
               alt="Toyota RAV4">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 203–219 HP | Automatic</p>
@@ -341,9 +340,9 @@
             </p>
           </div>
         </div>
-        <div id="f-cards-container">
-          <div id="featured-cars-card">
-            <img src="https://pngimg.com/d/mazda_PNG63.png" alt="Mazda CX-5">
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img src="../Assets/featured%20cars/car%204.jpeg" alt="Mazda CX-5">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 187–256 HP | Automatic</p>
           </div>
@@ -353,10 +352,10 @@
             <p>A compact SUV with a sleek design, responsive handling, and a comfortable interior for families.</p>
           </div>
         </div>
-        <div id="f-cards-container">
-          <div id="featured-cars-card">
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
             <img
-              src="https://dealerimages.dealereprocess.com/image/upload/c_limit,f_auto,fl_lossy,w_600/v1/svp/dep/22hyundaiioniq5/hyunda_22ioniq5_angularfront_atlaswhite"
+              src="../Assets/featured%20cars/car2.jpg.jpeg"
               alt="Hyundai Ioniq 5">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 168–320 HP | Automatic (Electric)</p>
@@ -367,9 +366,9 @@
             <p>A futuristic electric SUV with innovative features, great efficiency, and a bold design.</p>
           </div>
         </div>
-        <div id="f-cards-container">
-          <div id="featured-cars-card">
-            <img src="https://www.pngplay.com/wp-content/uploads/13/Kia-Telluride-Download-Free-PNG.png"
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img src="../Assets/featured%20cars/car1.webp"
               alt="Kia Telluride">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 291 HP | Automatic</p>
@@ -396,56 +395,56 @@
       <div class="brands-container">
         <!-- BMW -->
         <div class="brand-card">
-          <img src="https://www.carlogos.org/car-logos/bmw-logo.png" alt="BMW">
+          <div class="brand-badge" aria-hidden="true">B</div>
           <h3>BMW</h3>
           <p>Luxury vehicles known for performance and innovation</p>
         </div>
 
         <!-- Mercedes -->
         <div class="brand-card">
-          <img src="https://www.carlogos.org/logo/Mercedes-Benz-logo-2011-1920x1080.png" alt="Mercedes-Benz">
+          <div class="brand-badge" aria-hidden="true">M</div>
           <h3>Mercedes-Benz</h3>
           <p>Premium vehicles with cutting-edge technology</p>
         </div>
 
         <!-- Audi -->
         <div class="brand-card">
-          <img src="https://www.carlogos.org/car-logos/audi-logo.png" alt="Audi">
+          <div class="brand-badge" aria-hidden="true">A</div>
           <h3>Audi</h3>
           <p>German engineering with sophisticated design</p>
         </div>
 
         <!-- Toyota -->
         <div class="brand-card">
-          <img src="https://www.carlogos.org/car-logos/toyota-logo.png" alt="Toyota">
+          <div class="brand-badge" aria-hidden="true">T</div>
           <h3>Toyota</h3>
           <p>Reliable and efficient vehicles for every need</p>
         </div>
 
         <!-- Ferrari -->
         <div class="brand-card">
-          <img src="https://www.carlogos.org/logo/Ferrari-logo-2560x1440.png" alt="Ferrari">
+          <div class="brand-badge" aria-hidden="true">F</div>
           <h3>Ferrari</h3>
           <p>Italian supercars with racing heritage</p>
         </div>
 
         <!-- Porsche -->
         <div class="brand-card">
-          <img src="https://www.carlogos.org/car-logos/porsche-logo.png" alt="Porsche">
+          <div class="brand-badge" aria-hidden="true">P</div>
           <h3>Porsche</h3>
           <p>Sports cars combining luxury and performance</p>
         </div>
 
         <!-- Tesla -->
         <div class="brand-card">
-          <img src="https://www.carlogos.org/car-logos/tesla-logo.png" alt="Tesla">
+          <div class="brand-badge" aria-hidden="true">T</div>
           <h3>Tesla</h3>
           <p>Electric vehicles pushing technological boundaries</p>
         </div>
 
         <!-- Land Rover -->
         <div class="brand-card">
-          <img src="https://www.carlogos.org/logo/Land-Rover-logo-2011-1920x1080.png" alt="Land Rover">
+          <div class="brand-badge" aria-hidden="true">L</div>
           <h3>Land Rover</h3>
           <p>Luxury SUVs with unparalleled off-road capability</p>
         </div>
@@ -462,7 +461,7 @@
       <div class="testimonials-container">
         <!-- Testimonial 1 -->
         <div class="testimonial">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-1tcZ9AWzzwu277kA0NAaGBdohRFmt-r59Q&s"
+          <img src="../Assets/clients/360_F_214746128_31JkeaP6rU0NzzzdFC4khGkmqc8noe6h.jpg"
             alt="Liam Carter">
           <h4>Liam Carter</h4>
           <p>"CarVilla made my car-buying experience seamless and enjoyable. Their team was professional, and I found
@@ -471,7 +470,7 @@
         <!-- Testimonial 2 -->
         <div class="testimonial">
           <img
-            src="https://c8.alamy.com/comp/JBEFBR/confident-happy-business-woman-posing-isolated-on-a-white-background-JBEFBR.jpg"
+            src="../Assets/clients/ChatGPT%20Image%20Apr%2015%2C%202025%2C%2002_49_26%20PM.png"
             alt="Sophia Bennett">
           <h4>Sophia Bennett</h4>
           <p>"I was impressed by the wide selection of cars and the excellent customer service. CarVilla truly exceeded
@@ -480,7 +479,7 @@
         <!-- Testimonial 3 -->
         <div class="testimonial">
           <img
-            src="https://st.depositphotos.com/1743476/1276/i/950/depositphotos_12765264-stock-photo-smiling-business-man.jpg"
+            src="../Assets/clients/ChatGPT%20Image%20Apr%2015%2C%202025%2C%2002_50_20%20PM.png"
             alt="Ethan Rivera">
           <h4>Ethan Rivera</h4>
           <p>"The team at CarVilla helped me find my dream car. Their expertise and dedication made the process
@@ -489,18 +488,7 @@
       </div>
       <div class="clients-logos">
         <h3>Trusted By</h3>
-        <div class="logos-container">
-          <img
-            src="https://images.squarespace-cdn.com/content/v1/54a8956de4b00fb49e1c9675/1553724256165-4BY0JHG0HYKP3E4WM2HW/CARFAX+Brand+Header.png"
-            alt="Client 1">
-          <img src="https://carfax.world/static/assets/img/AutoCheck.jpg" alt="Client 2">
-          <img src="https://vectorseek.com/wp-content/uploads/2023/08/Bosch-Automotive-Logo-Vector.svg-.png"
-            alt="Client 3">
-          <img src="https://cdn.entergynewsroom.com/userfiles/TX%20Advocate%20Power/JD%20Power.png" alt="Client 4">
-          <img
-            src="https://i.pinimg.com/736x/87/00/88/870088d039540e5ce066ff5b17d8fdf9.jpg"
-            alt="Client 5">
-        </div>
+        <div class="logos-container"><span class="trusted-name">CARFAX</span><span class="trusted-name">AutoCheck</span><span class="trusted-name">Bosch</span><span class="trusted-name">J.D. Power</span><span class="trusted-name">CarVilla Partners</span>
       </div>
     </div>
     <footer style="background-color: #2c2e4a; color: white; padding: 40px 0 0 0; font-family: sans-serif; width: 100%;">
@@ -512,20 +500,20 @@
           <p>Your trusted destination for quality new and used cars, with a focus on reliability, value, and customer
             satisfaction.</p><br>
           <div id="contact-info">
-            <p> <a href=""><b>name@domain.com</b></a></p>
-            <p> <a href=""><b>+1 (222) 1234567890</b></a>
+            <p> <a href="mailto:name@domain.com"><b>name@domain.com</b></a></p>
+            <p> <a href="tel:+12221234567890"><b>+1 (222) 1234567890</b></a>
             </p>
           </div>
         </div>
 
         <!-- About Section -->
         <div class="About-footer" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
-          <h3 style="cursor: pointer;">ABOUT DEVLOON</h3>
+          <h3 style="cursor: pointer;">ABOUT CARVILLA</h3>
           <ul>
-            <li><a href="">About Us</a></li>
-            <li><a href="">Career</a></li>
-            <li><a href="">Terms of service</a></li>
-            <li><a href="">Privacy Policy</a></li>
+            <li><a href="#Clients">About Us</a></li>
+            <li><a href="#footer1">Career</a></li>
+            <li><a href="#footer1">Terms of service</a></li>
+            <li><a href="#footer1">Privacy Policy</a></li>
           </ul>
         </div>
 
@@ -533,17 +521,17 @@
         <div id="Top-Brands" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
           <h3 style="cursor: pointer;">TOP BRANDS</h3>
           <ul>
-            <li><a href="">BMW</a></li>
-            <li><a href="">Ferrari</a></li>
-            <li><a href="">Lamborghini</a></li>
-            <li><a href="">Porsche</a></li>
-            <li><a href="">Camaro</a></li>
-            <li><a href="">Land Rover</a></li>
-            <li><a href="">Audi</a></li>
-            <li><a href="">Aston Martin</a></li>
-            <li><a href="">Infiniti</a></li>
-            <li><a href="">Mercedes</a></li>
-            <li><a href="">Nissan</a></li>
+            <li><a href="#brands-section">BMW</a></li>
+            <li><a href="#brands-section">Ferrari</a></li>
+            <li><a href="#brands-section">Lamborghini</a></li>
+            <li><a href="#brands-section">Porsche</a></li>
+            <li><a href="#brands-section">Camaro</a></li>
+            <li><a href="#brands-section">Land Rover</a></li>
+            <li><a href="#brands-section">Audi</a></li>
+            <li><a href="#brands-section">Aston Martin</a></li>
+            <li><a href="#brands-section">Infiniti</a></li>
+            <li><a href="#brands-section">Mercedes</a></li>
+            <li><a href="#brands-section">Nissan</a></li>
           </ul>
         </div>
 
@@ -551,26 +539,18 @@
         <div id="News-Letter">
           <h3 style="cursor: pointer;">NEWS LETTER</h3>
           <p>Subscribe to get latest news update and informations</p>
-          <input type="email" placeholder="Add Email">
-          <button>Subscribe</button>
+          <form id="newsletter-form"><input type="email" id="newsletter-email" placeholder="Add Email" required>
+          <button type="submit">Subscribe</button><p id="newsletter-msg" role="status"></p></form>
         </div>
         <br>
 
       </div>
       <div id="footer1"
         style="display: flex; gap: 5px; justify-content: flex-end; align-items: center; margin-bottom: 20px;">
-        <a href="#" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">
-          <img src="https://img.icons8.com/color/48/facebook.png" alt="Facebook" width="24">Facebook
-        </a>
-        <a href="#" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">
-          <img src="https://img.icons8.com/ios-filled/50/000000/twitterx--v2.png" alt="Twitter" width="24">Twitter
-        </a>
-        <a href="#" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">
-          <img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram" width="24">Instagram
-        </a>
-        <a href="#" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">
-          <img src="https://img.icons8.com/fluency/48/linkedin.png" alt="LinkedIn" width="24">LinkedIn
-        </a>
+        <a href="https://www.facebook.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">Facebook</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">Twitter</a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">Instagram</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">LinkedIn</a>
       </div>
 
       <!-- Footer Bottom -->
@@ -586,16 +566,11 @@
 
 
     </footer>
-    <!-- <script>
-          function MyFunction(info) {
-            const element = document.getElementById("info");
-          }
-        </script>
-        <script>
-          function Myfunction(contentsection) {
-            const element = document.getElementById("content-section");
-          }
-        </script> -->
+    
 
-</html>
+<div id="car-modal" class="car-modal" hidden role="dialog" aria-modal="true" aria-labelledby="car-modal-title">
+      <div class="car-modal-box"><button type="button" id="car-modal-close" aria-label="Close">×</button>
+      <h2 id="car-modal-title"></h2><div id="car-modal-body"></div></div></div>
+    <script src="../java%20script/script.js"></script>
 </body>
+</html>

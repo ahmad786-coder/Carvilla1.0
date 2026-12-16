@@ -1,144 +1,576 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Carvilla — Buy &amp; Sell Cars in Pakistan | New &amp; Used Cars</title>
-<meta name="description" content="Carvilla is Pakistan's trusted car dealership. Browse verified new and used cars — Toyota, Honda, Suzuki, Kia, Hyundai and more — with transparent PKR pricing, warranty and financing.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23f59e0b'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%230b1220'%3EC%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="Assets/Logo/logoimage.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarVilla — Get Your Desired Car at a Reasonable Price</title>
+  <meta name="description" content="CarVilla — new and featured cars, services, top brands and client reviews.">
+  <link rel="stylesheet" href="css/stylecar.css">
 </head>
+
 <body>
-<header class="site-header">
-  <a class="logo" href="#home" aria-label="Carvilla home"><span class="logo-mark">C</span> Car<span class="accent">villa</span></a>
-  <button id="menuBtn" class="menu-btn" aria-label="Open navigation menu" aria-expanded="false">☰</button>
-  <nav id="navLinks" class="nav-links" aria-label="Main navigation">
-    <a href="#home">Home</a><a href="#featured">Featured</a><a href="#cars">Buy a Car</a>
-    <a href="#services">Services</a><a href="#why">Why Carvilla</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
-    <a class="btn small" href="#cars">Browse Cars</a>
-  </nav>
-</header>
+  <div id="first-page">
+    <header>
+      <div id="header">
+        <nav>
+          <div id="navbar">
+            <div class="logo"><img id="logo-img" src="Assets/Logo/logoimage-removebg-preview.png"
+                alt="Carvilla Logo"></div>
 
-<main id="home">
-  <section class="hero">
-    <div class="hero-inner">
-      <p class="eyebrow">Pakistan's Trusted Car Dealership</p>
-      <h1>Find Your Perfect Car, <span class="accent">Without the Hassle.</span></h1>
-      <p class="lead">Verified cars, transparent PKR prices, warranty and easy financing — from a Suzuki Alto for the city to a Fortuner for the mountains.</p>
-      <div class="hero-search" role="search">
-        <input id="heroSearch" type="search" placeholder="Search brand, model or city — e.g. Corolla, SUV, Lahore" aria-label="Search cars">
-        <button id="heroSearchBtn" class="btn">Search Cars</button>
+            <ul id="menu">
+              <li><a href="#backimage">HOME</a></li>
+              <li><a href="#contentsection">SERVICE</a></li>
+              <li><a href="#newcarscontainer">NEW CARS</a></li>
+              <li><a href="#FeaturedCarsContainer">FEATURED CARS</a></li>
+              <li><a href="#brandssection">BRANDS</a></li>
+              <li><a href="#footer1">CONTACT</a></li>
+            </ul>
+            <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+          </div>
+        </nav>
+
       </div>
-      <ul class="hero-stats">
-        <li><strong>18+</strong><span>Cars in stock</span></li>
-        <li><strong>9</strong><span>Top brands</span></li>
-        <li><strong>12 mo</strong><span>Warranty*</span></li>
-        <li><strong>4.9★</strong><span>Customer rating</span></li>
-      </ul>
-    </div>
-  </section>
+      <img id="backimage" src="Assets/welcome/carvilla88bg.png" alt="CarVilla showroom">
 
-  <section id="services" class="section">
-    <p class="eyebrow center">What We Offer</p><h2 class="center">Our Services</h2>
-    <div class="grid three">
-      <article class="feature"><div class="icon">🚗</div><h3>Dealership of Cars</h3><p>The largest selection of verified new and used cars with unbeatable, transparent deals — no hidden charges, ever.</p></article>
-      <article class="feature"><div class="icon">🛡️</div><h3>Repair Warranty</h3><p>Enjoy peace of mind with our repair warranty on every certified car — coverage you can actually count on.</p></article>
-      <article class="feature"><div class="icon">📋</div><h3>Insurance &amp; Financing</h3><p>Comprehensive insurance and bank financing arranged in-house, tailored to protect what matters most.</p></article>
-    </div>
-  </section>
+      <div id="info">
+        <h1>get your desired car in reasonable price</h1>
+        <br><br>
+        <h2>Find your dream car at the best price shop now...!</h2>
 
-  <section id="featured" class="section alt">
-    <p class="eyebrow center">Hand-Picked For You</p><h2 class="center">Featured Cars</h2>
-    <p class="center muted">Our most-loved cars this month — inspected, certified and ready to drive home.</p>
-    <div id="featuredGrid" class="grid cards"></div>
-  </section>
-
-  <section id="cars" class="section">
-    <p class="eyebrow center">Full Inventory</p><h2 class="center">Buy a Car</h2>
-    <form class="filters" id="filterForm" onsubmit="return false" aria-label="Filter cars">
-      <label>Search<input id="searchInput" type="search" placeholder="Brand, model, city…"></label>
-      <label>Brand<select id="brandFilter"></select></label>
-      <label>Body Type<select id="bodyFilter"></select></label>
-      <label>Fuel<select id="fuelFilter"></select></label>
-      <label>Transmission<select id="transFilter"></select></label>
-      <label>Max Price<select id="priceFilter">
-        <option value="">Any price</option><option value="4000000">Up to PKR 40 Lakh</option>
-        <option value="6000000">Up to PKR 60 Lakh</option><option value="9000000">Up to PKR 90 Lakh</option>
-        <option value="12000000">Up to PKR 1.2 Crore</option><option value="20000000">Up to PKR 2 Crore</option>
-      </select></label>
-      <label>Sort By<select id="sortSelect">
-        <option value="featured">Featured first</option><option value="price-asc">Price: Low to High</option>
-        <option value="price-desc">Price: High to Low</option><option value="year-desc">Newest first</option>
-        <option value="mileage-asc">Lowest mileage</option>
-      </select></label>
-      <button type="button" id="resetBtn" class="btn ghost">Reset Filters</button>
-    </form>
-    <p id="resultsCount" class="muted" aria-live="polite"></p>
-    <div id="carsGrid" class="grid cards"></div>
-  </section>
-
-  <section id="why" class="section alt">
-    <p class="eyebrow center">The Carvilla Promise</p><h2 class="center">Why Choose Carvilla?</h2>
-    <div class="grid four">
-      <article class="feature"><div class="icon">✅</div><h3>200-Point Inspection</h3><p>Every car passes a full mechanical, electrical and document check before it is listed.</p></article>
-      <article class="feature"><div class="icon">💰</div><h3>Transparent Pricing</h3><p>The price you see is the price you pay. No hidden fees, no last-minute surprises.</p></article>
-      <article class="feature"><div class="icon">🔁</div><h3>7-Day Exchange</h3><p>Changed your mind? Exchange your car within 7 days, no questions asked.*</p></article>
-      <article class="feature"><div class="icon">🏦</div><h3>Easy Financing</h3><p>Bank financing and insurance arranged in-house with fast, same-day approvals.</p></article>
-    </div>
-    <div class="brands" aria-label="Brands we stock">
-      <span>Toyota</span><span>Honda</span><span>Suzuki</span><span>Kia</span><span>Hyundai</span><span>MG</span><span>Haval</span><span>Changan</span>
-    </div>
-  </section>
-
-  <section id="reviews" class="section">
-    <p class="eyebrow center">Happy Drivers</p><h2 class="center">What Our Customers Say</h2>
-    <div class="grid three">
-      <blockquote class="review"><p class="stars">★★★★★</p><p>“Carvilla made my car-buying experience seamless and enjoyable. Their team was professional, and I found the perfect Corolla within my budget.”</p><footer><span class="avatar">LC</span><div><strong>Liam Carter</strong><small>Lahore · Toyota Corolla</small></div></footer></blockquote>
-      <blockquote class="review"><p class="stars">★★★★★</p><p>“I was impressed by the wide selection of cars and the excellent customer service. Carvilla truly exceeded my expectations.”</p><footer><span class="avatar">SB</span><div><strong>Sophia Bennett</strong><small>Karachi · Kia Sportage</small></div></footer></blockquote>
-      <blockquote class="review"><p class="stars">★★★★★</p><p>“The team at Carvilla helped me find my dream car. Their expertise and dedication made the process stress-free and enjoyable.”</p><footer><span class="avatar">ER</span><div><strong>Ethan Rivera</strong><small>Islamabad · Honda Civic</small></div></footer></blockquote>
-    </div>
-  </section>
-
-  <section id="contact" class="section alt">
-    <p class="eyebrow center">Get In Touch</p><h2 class="center">Contact Us</h2>
-    <div class="contact-wrap">
-      <div class="contact-info">
-        <h3>Visit Our Showroom</h3>
-        <p>📍 Main Boulevard, Gulberg III, Lahore, Pakistan</p>
-        <p>📞 <a href="tel:+923001234567">+92 300 1234567</a></p>
-        <p>✉️ <a href="mailto:hello@carvilla.example">hello@carvilla.example</a></p>
-        <p>🕘 Mon–Sat: 9:00 AM – 9:00 PM · Sun: 12:00 – 6:00 PM</p>
-        <p class="muted small">*Warranty and exchange terms apply to certified cars. Prices are indicative demo listings in PKR.</p>
+        <a class="btn101" href="#footer1">Contact Us</a>
       </div>
-      <form id="contactForm" novalidate>
-        <label>Your Name *<input id="name" name="name" type="text" placeholder="e.g. Ahmad Raza" autocomplete="name"><small class="error" id="err-name"></small></label>
-        <label>Email *<input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email"><small class="error" id="err-email"></small></label>
-        <label>Mobile (optional)<input id="phone" name="phone" type="tel" placeholder="0300 1234567" autocomplete="tel"><small class="error" id="err-phone"></small></label>
-        <label>Message *<textarea id="message" name="message" rows="4" placeholder="Which car are you interested in?"></textarea><small class="error" id="err-message"></small></label>
-        <button type="submit" class="btn">Send Enquiry</button>
-        <p id="formSuccess" class="success" hidden role="status"></p>
-      </form>
+
+
+
+    </header>
+
+
+    <div id="custom-table">
+      <!-- Column 1 -->
+      <div class="single-model-search">
+        <h2>Select Year</h2>
+        <select class="form-control" id="search-year">
+          <option value="default">Year</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+          <option value="2022">2022</option>
+        </select>
+      </div>
+
+      <div class="single-model-search">
+        <h2>Select Make</h2>
+        <select class="form-control" id="search-make">
+          <option value="default">Make</option>
+          <option value="toyota">Toyota</option>
+          <option value="ford">Ford</option>
+          <option value="porsche">Porsche</option>
+          <option value="honda">Honda</option>
+        </select>
+      </div>
+
+      <div class="single-model-search">
+        <h2>Select Model</h2>
+        <select class="form-control" id="search-model">
+          <option value="default">Model</option>
+          <option value="ALTIS">ALTIS</option>
+          <option value="MARK X">MARK X</option>
+          <option value="PREMIO">PREMIO</option>
+          <option value="GRANDE">GRANDE</option>
+          <option value="YARIS">YARIS</option>
+        </select>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="single-model-search">
+        <h2>Body Style</h2>
+        <select class="form-control" id="search-style">
+          <option value="default">Style</option>
+          <option value="sedan">Sedan</option>
+          <option value="suv">SUV</option>
+          <option value="roadster">Roadster</option>
+          <option value="sport">Sport</option>
+        </select>
+      </div>
+
+      <div class="single-model-search">
+        <h2>Car Condition</h2>
+        <select class="form-control" id="search-condition">
+          <option value="default">Condition</option>
+          <option value="used">Used</option>
+          <option value="brand new">Brand New</option>
+        </select>
+      </div>
+
+      <div class="single-model-search">
+        <h2>Select Price</h2>
+        <select class="form-control" id="search-price">
+          <option value="default">Price</option>
+          <option value="$41,500">$41,500</option>
+          <option value="$16,605">$16,605</option>
+          <option value="$40,000">$40,000</option>
+          <option value="$20,000">$20,000</option>
+          <option value="$10,000">$10,000</option>
+        </select>
+      </div>
+      <!-- Search Button -->
+      <div class="search-button-container">
+        <button type="button" id="search-btn">Search</button>
+        <p id="search-result" class="search-result" role="status"></p>
+      </div>
     </div>
-  </section>
-</main>
+    <div id="contentsection"></div>
+    <br><br><br>
+    <section id="content-section">
+      <h2 style="color: black;">SERVICES</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="Assets/Service/vecteezy_red-new-luxury-suv-compact-car-parked-in-modern-showroom-for_7790082.jpg"
+            alt="Dealership of cars">
+          <div class="card-overlay">
+            <h3>Dealership of Cars</h3>
+          </div>
+          <div class="card-body">
+            <h3>The largest car dealership with the best selection and unbeatable deals.</h3>
 
-<footer class="site-footer">
-  <div class="footer-grid">
-    <div><a class="logo" href="#home"><span class="logo-mark">C</span> Car<span class="accent">villa</span></a>
-      <p class="muted">Verified cars, honest prices and service that keeps you driving — across Pakistan.</p></div>
-    <nav aria-label="Footer"><h4>Quick Links</h4><a href="#featured">Featured Cars</a><a href="#cars">Buy a Car</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
-    <div><h4>Popular Brands</h4><p class="muted">Toyota · Honda · Suzuki<br>Kia · Hyundai · MG · Haval</p></div>
-    <div><h4>New Arrivals Newsletter</h4><p class="muted">Be first to see fresh stock and price drops.</p>
-      <form id="newsForm" class="news"><input id="newsEmail" type="email" placeholder="Your email" aria-label="Email for newsletter"><button class="btn small" type="submit">Subscribe</button></form></div>
-  </div>
-  <p class="copyright">© <span id="year">2026</span> Carvilla. All rights reserved. Built with HTML, CSS &amp; JavaScript.</p>
-</footer>
+          </div>
+        </div>
 
-<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Car details">
-  <div class="modal-box"><button id="modalClose" class="modal-close" aria-label="Close details">✕</button><div id="modalContent"></div></div>
-</div>
-<div id="toast" class="toast" role="status" aria-live="polite"></div>
-<button id="toTop" class="to-top" aria-label="Back to top">↑</button>
-<script src="js/app.js"></script>
+        <div class="card">
+          <img src="Assets/featured%20cars/car3.jpeg"
+            alt="Unlimited repair warranty">
+          <div class="card-overlay">
+            <h3>Unlimited Repair Warranty</h3>
+          </div>
+          <div class="card-body">
+            <h3>Enjoy peace of mind with our unlimited repair warranty—coverage you can count on.</h3>
+
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="Assets/featured%20cars/car1.jpeg"
+            alt="Insurance Policy">
+          <div class="card-overlay">
+            <h3>Insurance Policy</h3>
+          </div>
+          <div class="card-body">
+            <h3>Comprehensive insurance coverage tailored to protect what matters most.</h3>
+
+          </div>
+        </div>
+      </div>
+      <br>
+      <br>
+    </section>
+    <div id="newcarscontainer"></div>
+    <br><br><br>
+    <!-- NEW CARS -->
+    <div id="new-cars-container">
+      <div class="new-cars-header">
+        <h5>checkout the latest cars</h5>
+        <h2>newest cars</h2>
+      </div>
+      <br><br>
+      <div class="slideshow-container">
+        <!-- Slide 1 - Ferrari -->
+        <div class="car-slide fade active">
+          <img src="Assets/featured%20cars/car1.webp" alt="Ferrari 488 Superfast" class="car-image">
+          <div class="car-info">
+            <h2>Ferrari 488 Superfast</h2>
+            <p>The Ferrari 488 is a high-performance sports car produced by the Italian luxury car manufacturer
+              Ferrari. It was introduced in 2015.</p>
+            <p>The Ferrari 812 Superfast, which has a V12 engine.</p>
+            <button type="button" class="view-details">View Details</button>
+          </div>
+        </div>
+
+        <!-- Slide 2 - Porsche -->
+        <div class="car-slide fade">
+          <img src="Assets/featured%20cars/car3.png" alt="Porsche 911 Turbo" class="car-image">
+          <div class="car-info">
+            <h2>Porsche 911 Turbo</h2>
+            <p>The Porsche 911 Turbo is a high-performance sports car known for its twin-turbocharged flat-six engine
+              and all-wheel drive.</p>
+            <p> The top speed exceeds 320 km/h (200 mph), offering both track performance and daily drivability</p>
+            <button type="button" class="view-details">View Details</button>
+          </div>
+        </div>
+
+        <!-- Slide 3 - Lamborghini -->
+        <div class="car-slide fade">
+          <img src="Assets/featured%20cars/car2.jpg.jpg" alt="Lamborghini Huracan" class="car-image">
+          <div class="car-info">
+            <h2>Lamborghini Huracan</h2>
+            <p>The Lamborghini Huracán is a high-performance V10-powered supercar introduced in 2014, succeeding the
+              Gallardo. </p>
+            <p> It features a 5.2-liter naturally aspirated V10 engine, producing up to 640 hp in the Huracán EVO and
+              Huracán STO versions. </p>
+            <button type="button" class="view-details">View Details</button>
+          </div>
+        </div>
+
+        <!-- Slide 4 - McLaren -->
+        <div class="car-slide fade">
+          <img src="Assets/featured%20cars/car%204.png" alt="McLaren 720S" class="car-image">
+          <div class="car-info">
+            <h2>McLaren 720S</h2>
+            <p>The McLaren 720S is a high-performance supercar introduced in 2017, succeeding the 650S. </p>
+            <p>The 720S Spider version adds an open-top experience with the same thrilling performance. </p>
+            <button type="button" class="view-details">View Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dots-container">
+        <span class="dot active" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+      </div>
+    </div>
+        <div id="FeaturedCarsContainer"></div>
+    <br><br><br><br>
+    <div id="Featured-Cars-Container">
+      <div class="featured-cars-header">
+        <h3>Checkout the Latest Cars</h3>
+        <h2>Featured Cars</h2>
+        <br>
+        <p style="font-weight: 700;">________</p>
+      </div>
+
+      <div id="featured-cars-cards">
+        <!-- Card 1 -->
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img
+              src="Assets/featured%20cars/car1.webp"
+              alt="Mercedes-Benz E-Class">
+            <hr>
+            <p class="car-spec">Model: 2024 | 0 mi | 255–375 HP | Automatic</p>
+          </div>
+          <div class="card-description">
+            <h2>Mercedes-Benz E-Class</h2>
+            <h4>$62,450</h4>
+            <p>A luxury sedan offering advanced features, premium comfort, and a powerful engine for a smooth driving
+              experience.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img src="Assets/featured%20cars/car2.jpg.jpg"
+              alt="Toyota Camry">
+            <hr>
+            <p class="car-spec">Model: 2024 | 0 mi | 203–301 HP | Automatic</p>
+          </div>
+          <div class="card-description">
+            <h2>Toyota Camry</h2>
+            <h4>$29,495</h4>
+            <p>A reliable and fuel-efficient sedan, perfect for daily commutes and long drives with a stylish design.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img
+              src="Assets/featured%20cars/car3.png"
+              alt="Honda Accord">
+            <hr>
+            <p class="car-spec">Model: 2024 | 0 mi | 192–204 HP | Automatic</p>
+          </div>
+          <div class="card-description">
+            <h2>Honda Accord</h2>
+            <h4>$27,895</h4>
+            <p>A spacious and stylish sedan equipped with cutting-edge technology and excellent performance.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img
+              src="Assets/featured%20cars/car%204.png"
+              alt="Tesla Model 3">
+            <hr>
+            <p class="car-spec">Model: 2024 | 0 mi | 255–382 HP | Automatic (Electric)</p>
+          </div>
+          <div class="card-description">
+            <h2>Tesla Model 3</h2>
+            <h4>$38,990</h4>
+            <p>A high-performance electric vehicle with impressive range, innovative features, and eco-friendly design.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img src="Assets/featured%20cars/car1.jpeg"
+              alt="BMW 3 Series">
+            <hr>
+            <p class="car-spec">Model: 2024 | 0 mi | 255–382 HP | Automatic</p>
+          </div>
+          <div class="card-description">
+            <h2>BMW 3 Series</h2>
+            <h4>$43,800</h4>
+            <p>A sporty and elegant sedan with dynamic driving capabilities and a luxurious interior.</p>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img
+              src="Assets/featured%20cars/car3.jpeg"
+              alt="Toyota RAV4">
+            <hr>
+            <p class="car-spec">Model: 2024 | 0 mi | 203–219 HP | Automatic</p>
+          </div>
+          <div class="card-description">
+            <h2>Toyota RAV4</h2>
+            <h4>$28,475</h4>
+            <p>A versatile SUV designed for both off-road adventures and city driving, offering comfort and reliability.
+            </p>
+          </div>
+        </div>
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img src="Assets/featured%20cars/car%204.jpeg" alt="Mazda CX-5">
+            <hr>
+            <p class="car-spec">Model: 2024 | 0 mi | 187–256 HP | Automatic</p>
+          </div>
+          <div class="card-description">
+            <h2>Mazda CX-5</h2>
+            <h4>$26,700</h4>
+            <p>A compact SUV with a sleek design, responsive handling, and a comfortable interior for families.</p>
+          </div>
+        </div>
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img
+              src="Assets/featured%20cars/car2.jpg.jpeg"
+              alt="Hyundai Ioniq 5">
+            <hr>
+            <p class="car-spec">Model: 2024 | 0 mi | 168–320 HP | Automatic (Electric)</p>
+          </div>
+          <div class="card-description">
+            <h2>Hyundai Ioniq 5</h2>
+            <h4>$41,450</h4>
+            <p>A futuristic electric SUV with innovative features, great efficiency, and a bold design.</p>
+          </div>
+        </div>
+        <div class="f-cards-container">
+          <div class="featured-cars-card">
+            <img src="Assets/featured%20cars/car1.webp"
+              alt="Kia Telluride">
+            <hr>
+            <p class="car-spec">Model: 2024 | 0 mi | 291 HP | Automatic</p>
+          </div>
+          <div class="card-description">
+            <h2>Kia Telluride</h2>
+            <h4>$35,690</h4>
+            <p>A spacious and family-friendly SUV with a bold exterior, advanced safety features, and a comfortable
+              ride.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="brandssection"></div><br><br><br>
+    <br>
+    <!-- NEW BRANDS SECTION -->
+    <div id="brands-section">
+      <div class="brands-header">
+        <h5>EXPLORE OUR PARTNERS</h5>
+        <h2>TOP BRANDS</h2>
+        <p style="font-weight: 700;">________</p>
+      </div>
+
+      <div class="brands-container">
+        <!-- BMW -->
+        <div class="brand-card">
+          <div class="brand-badge" aria-hidden="true">B</div>
+          <h3>BMW</h3>
+          <p>Luxury vehicles known for performance and innovation</p>
+        </div>
+
+        <!-- Mercedes -->
+        <div class="brand-card">
+          <div class="brand-badge" aria-hidden="true">M</div>
+          <h3>Mercedes-Benz</h3>
+          <p>Premium vehicles with cutting-edge technology</p>
+        </div>
+
+        <!-- Audi -->
+        <div class="brand-card">
+          <div class="brand-badge" aria-hidden="true">A</div>
+          <h3>Audi</h3>
+          <p>German engineering with sophisticated design</p>
+        </div>
+
+        <!-- Toyota -->
+        <div class="brand-card">
+          <div class="brand-badge" aria-hidden="true">T</div>
+          <h3>Toyota</h3>
+          <p>Reliable and efficient vehicles for every need</p>
+        </div>
+
+        <!-- Ferrari -->
+        <div class="brand-card">
+          <div class="brand-badge" aria-hidden="true">F</div>
+          <h3>Ferrari</h3>
+          <p>Italian supercars with racing heritage</p>
+        </div>
+
+        <!-- Porsche -->
+        <div class="brand-card">
+          <div class="brand-badge" aria-hidden="true">P</div>
+          <h3>Porsche</h3>
+          <p>Sports cars combining luxury and performance</p>
+        </div>
+
+        <!-- Tesla -->
+        <div class="brand-card">
+          <div class="brand-badge" aria-hidden="true">T</div>
+          <h3>Tesla</h3>
+          <p>Electric vehicles pushing technological boundaries</p>
+        </div>
+
+        <!-- Land Rover -->
+        <div class="brand-card">
+          <div class="brand-badge" aria-hidden="true">L</div>
+          <h3>Land Rover</h3>
+          <p>Luxury SUVs with unparalleled off-road capability</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMPROVED CLIENTS SECTION -->
+    <div id="Clients">
+      <div class="clients-header">
+        <h3>What Our Clients Say</h3>
+        <p>We are honored to have served a wide range of clients who trust us for their car needs. Here's what they have
+          to say about CarVilla.</p>
+      </div>
+      <div class="testimonials-container">
+        <!-- Testimonial 1 -->
+        <div class="testimonial">
+          <img src="Assets/clients/360_F_214746128_31JkeaP6rU0NzzzdFC4khGkmqc8noe6h.jpg"
+            alt="Liam Carter">
+          <h4>Liam Carter</h4>
+          <p>"CarVilla made my car-buying experience seamless and enjoyable. Their team was professional, and I found
+            the perfect car within my budget."</p>
+        </div>
+        <!-- Testimonial 2 -->
+        <div class="testimonial">
+          <img
+            src="Assets/clients/ChatGPT%20Image%20Apr%2015%2C%202025%2C%2002_49_26%20PM.png"
+            alt="Sophia Bennett">
+          <h4>Sophia Bennett</h4>
+          <p>"I was impressed by the wide selection of cars and the excellent customer service. CarVilla truly exceeded
+            my expectations."</p>
+        </div>
+        <!-- Testimonial 3 -->
+        <div class="testimonial">
+          <img
+            src="Assets/clients/ChatGPT%20Image%20Apr%2015%2C%202025%2C%2002_50_20%20PM.png"
+            alt="Ethan Rivera">
+          <h4>Ethan Rivera</h4>
+          <p>"The team at CarVilla helped me find my dream car. Their expertise and dedication made the process
+            stress-free and enjoyable."</p>
+        </div>
+      </div>
+      <div class="clients-logos">
+        <h3>Trusted By</h3>
+        <div class="logos-container"><span class="trusted-name">CARFAX</span><span class="trusted-name">AutoCheck</span><span class="trusted-name">Bosch</span><span class="trusted-name">J.D. Power</span><span class="trusted-name">CarVilla Partners</span>
+      </div>
+    </div>
+    <footer style="background-color: #2c2e4a; color: white; padding: 40px 0 0 0; font-family: sans-serif; width: 100%;">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; padding: 0 20px;">
+
+        <!-- Company Info -->
+        <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
+          <h2 style="color: white; cursor: pointer;">CARVILLA</h2>
+          <p>Your trusted destination for quality new and used cars, with a focus on reliability, value, and customer
+            satisfaction.</p><br>
+          <div id="contact-info">
+            <p> <a href="mailto:name@domain.com"><b>name@domain.com</b></a></p>
+            <p> <a href="tel:+12221234567890"><b>+1 (222) 1234567890</b></a>
+            </p>
+          </div>
+        </div>
+
+        <!-- About Section -->
+        <div class="About-footer" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
+          <h3 style="cursor: pointer;">ABOUT CARVILLA</h3>
+          <ul>
+            <li><a href="#Clients">About Us</a></li>
+            <li><a href="#footer1">Career</a></li>
+            <li><a href="#footer1">Terms of service</a></li>
+            <li><a href="#footer1">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Top Brands -->
+        <div id="Top-Brands" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
+          <h3 style="cursor: pointer;">TOP BRANDS</h3>
+          <ul>
+            <li><a href="#brands-section">BMW</a></li>
+            <li><a href="#brands-section">Ferrari</a></li>
+            <li><a href="#brands-section">Lamborghini</a></li>
+            <li><a href="#brands-section">Porsche</a></li>
+            <li><a href="#brands-section">Camaro</a></li>
+            <li><a href="#brands-section">Land Rover</a></li>
+            <li><a href="#brands-section">Audi</a></li>
+            <li><a href="#brands-section">Aston Martin</a></li>
+            <li><a href="#brands-section">Infiniti</a></li>
+            <li><a href="#brands-section">Mercedes</a></li>
+            <li><a href="#brands-section">Nissan</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div id="News-Letter">
+          <h3 style="cursor: pointer;">NEWS LETTER</h3>
+          <p>Subscribe to get latest news update and informations</p>
+          <form id="newsletter-form"><input type="email" id="newsletter-email" placeholder="Add Email" required>
+          <button type="submit">Subscribe</button><p id="newsletter-msg" role="status"></p></form>
+        </div>
+        <br>
+
+      </div>
+      <div id="footer1"
+        style="display: flex; gap: 5px; justify-content: flex-end; align-items: center; margin-bottom: 20px;">
+        <a href="https://www.facebook.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">Facebook</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">Twitter</a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">Instagram</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">LinkedIn</a>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div
+        style="margin-top: 30px; border-top: 1px solid #444; padding: 20px 20px 0 20px; display: flex; justify-content: center; flex-wrap: wrap;">
+        <div>
+          <p style="margin: 0;">&copy; 2023 CarVilla. All rights reserved.</p>
+          <p style="margin: 0;">Get your desired car at a reasonable price</p>
+        </div>
+
+      </div>
+
+
+
+    </footer>
+    
+
+<div id="car-modal" class="car-modal" hidden role="dialog" aria-modal="true" aria-labelledby="car-modal-title">
+      <div class="car-modal-box"><button type="button" id="car-modal-close" aria-label="Close">×</button>
+      <h2 id="car-modal-title"></h2><div id="car-modal-body"></div></div></div>
+    <script src="java%20script/script.js"></script>
 </body>
 </html>
