@@ -32,11 +32,11 @@
         </nav>
 
       </div>
-      <img id="backimage" src="Assets/welcome/carvilla88bg.png" alt="CarVilla showroom">
+      <img id="backimage" fetchpriority="high" src="Assets/welcome/carvilla88bg.png" alt="CarVilla showroom">
 
       <div id="info">
         <h1>get your desired car in reasonable price</h1>
-        <br><br>
+        
         <h2>Find your dream car at the best price shop now...!</h2>
 
         <a class="btn101" href="#footer1">Contact Us</a>
@@ -51,7 +51,7 @@
       <!-- Column 1 -->
       <div class="single-model-search">
         <h2>Select Year</h2>
-        <select class="form-control" id="search-year">
+        <select class="form-control" id="search-year" aria-label="Select year">
           <option value="default">Year</option>
           <option value="2025">2025</option>
           <option value="2024">2024</option>
@@ -62,7 +62,7 @@
 
       <div class="single-model-search">
         <h2>Select Make</h2>
-        <select class="form-control" id="search-make">
+        <select class="form-control" id="search-make" aria-label="Select make">
           <option value="default">Make</option>
           <option value="toyota">Toyota</option>
           <option value="ford">Ford</option>
@@ -73,7 +73,7 @@
 
       <div class="single-model-search">
         <h2>Select Model</h2>
-        <select class="form-control" id="search-model">
+        <select class="form-control" id="search-model" aria-label="Select model">
           <option value="default">Model</option>
           <option value="ALTIS">ALTIS</option>
           <option value="MARK X">MARK X</option>
@@ -86,7 +86,7 @@
       <!-- Column 2 -->
       <div class="single-model-search">
         <h2>Body Style</h2>
-        <select class="form-control" id="search-style">
+        <select class="form-control" id="search-style" aria-label="Body style">
           <option value="default">Style</option>
           <option value="sedan">Sedan</option>
           <option value="suv">SUV</option>
@@ -97,7 +97,7 @@
 
       <div class="single-model-search">
         <h2>Car Condition</h2>
-        <select class="form-control" id="search-condition">
+        <select class="form-control" id="search-condition" aria-label="Car condition">
           <option value="default">Condition</option>
           <option value="used">Used</option>
           <option value="brand new">Brand New</option>
@@ -106,7 +106,7 @@
 
       <div class="single-model-search">
         <h2>Select Price</h2>
-        <select class="form-control" id="search-price">
+        <select class="form-control" id="search-price" aria-label="Select price">
           <option value="default">Price</option>
           <option value="$41,500">$41,500</option>
           <option value="$16,605">$16,605</option>
@@ -122,12 +122,11 @@
       </div>
     </div>
     <div id="contentsection"></div>
-    <br><br><br>
-    <section id="content-section">
-      <h2 style="color: black;">SERVICES</h2>
+<section id="content-section">
+      <h2>SERVICES</h2>
       <div class="cards">
         <div class="card">
-          <img src="Assets/Service/vecteezy_red-new-luxury-suv-compact-car-parked-in-modern-showroom-for_7790082.jpg"
+          <img loading="lazy" decoding="async" src="Assets/Service/vecteezy_red-new-luxury-suv-compact-car-parked-in-modern-showroom-for_7790082.jpg"
             alt="Dealership of cars">
           <div class="card-overlay">
             <h3>Dealership of Cars</h3>
@@ -139,7 +138,7 @@
         </div>
 
         <div class="card">
-          <img src="Assets/featured%20cars/car3.jpeg"
+          <img loading="lazy" decoding="async" src="Assets/featured%20cars/car3.jpeg"
             alt="Unlimited repair warranty">
           <div class="card-overlay">
             <h3>Unlimited Repair Warranty</h3>
@@ -163,22 +162,18 @@
           </div>
         </div>
       </div>
-      <br>
-      <br>
-    </section>
+</section>
     <div id="newcarscontainer"></div>
-    <br><br><br>
-    <!-- NEW CARS -->
+<!-- NEW CARS -->
     <div id="new-cars-container">
       <div class="new-cars-header">
         <h5>checkout the latest cars</h5>
         <h2>newest cars</h2>
       </div>
-      <br><br>
-      <div class="slideshow-container">
+<div class="slideshow-container">
         <!-- Slide 1 - Ferrari -->
         <div class="car-slide fade active">
-          <img src="Assets/featured%20cars/car1.webp" alt="Ferrari 488 Superfast" class="car-image">
+          <img loading="lazy" decoding="async" src="Assets/featured%20cars/car1.webp" alt="Ferrari 488 Superfast" class="car-image">
           <div class="car-info">
             <h2>Ferrari 488 Superfast</h2>
             <p>The Ferrari 488 is a high-performance sports car produced by the Italian luxury car manufacturer
@@ -190,7 +185,7 @@
 
         <!-- Slide 2 - Porsche -->
         <div class="car-slide fade">
-          <img src="Assets/featured%20cars/car3.png" alt="Porsche 911 Turbo" class="car-image">
+          <img loading="lazy" decoding="async" src="Assets/featured%20cars/car3.png" alt="Porsche 911 Turbo" class="car-image">
           <div class="car-info">
             <h2>Porsche 911 Turbo</h2>
             <p>The Porsche 911 Turbo is a high-performance sports car known for its twin-turbocharged flat-six engine
@@ -202,7 +197,7 @@
 
         <!-- Slide 3 - Lamborghini -->
         <div class="car-slide fade">
-          <img src="Assets/featured%20cars/car2.jpg.jpg" alt="Lamborghini Huracan" class="car-image">
+          <img loading="lazy" decoding="async" src="Assets/featured%20cars/car2.jpg.jpg" alt="Lamborghini Huracan" class="car-image">
           <div class="car-info">
             <h2>Lamborghini Huracan</h2>
             <p>The Lamborghini Huracán is a high-performance V10-powered supercar introduced in 2014, succeeding the
@@ -215,7 +210,7 @@
 
         <!-- Slide 4 - McLaren -->
         <div class="car-slide fade">
-          <img src="Assets/featured%20cars/car%204.png" alt="McLaren 720S" class="car-image">
+          <img loading="lazy" decoding="async" src="Assets/featured%20cars/car%204.png" alt="McLaren 720S" class="car-image">
           <div class="car-info">
             <h2>McLaren 720S</h2>
             <p>The McLaren 720S is a high-performance supercar introduced in 2017, succeeding the 650S. </p>
@@ -226,20 +221,19 @@
       </div>
 
       <div class="dots-container">
-        <span class="dot active" onclick="currentSlide(1)"></span>
-        <span class="dot" onclick="currentSlide(2)"></span>
-        <span class="dot" onclick="currentSlide(3)"></span>
-        <span class="dot" onclick="currentSlide(4)"></span>
+        <button type="button" class="dot active" aria-label="Slide 1" onclick="currentSlide(1)"></button>
+        <button type="button" class="dot" aria-label="Slide 2" onclick="currentSlide(2)"></button>
+        <button type="button" class="dot" aria-label="Slide 3" onclick="currentSlide(3)"></button>
+        <button type="button" class="dot" aria-label="Slide 4" onclick="currentSlide(4)"></button>
       </div>
     </div>
         <div id="FeaturedCarsContainer"></div>
-    <br><br><br><br>
-    <div id="Featured-Cars-Container">
+<div id="Featured-Cars-Container">
       <div class="featured-cars-header">
         <h3>Checkout the Latest Cars</h3>
         <h2>Featured Cars</h2>
         <br>
-        <p style="font-weight: 700;">________</p>
+        <p class="section-rule" aria-hidden="true"></p>
       </div>
 
       <div id="featured-cars-cards">
@@ -263,7 +257,7 @@
         <!-- Card 2 -->
         <div class="f-cards-container">
           <div class="featured-cars-card">
-            <img src="Assets/featured%20cars/car2.jpg.jpg"
+            <img loading="lazy" decoding="async" src="Assets/featured%20cars/car2.jpg.jpg"
               alt="Toyota Camry">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 203–301 HP | Automatic</p>
@@ -312,7 +306,7 @@
         <!-- Card 5 -->
         <div class="f-cards-container">
           <div class="featured-cars-card">
-            <img src="Assets/featured%20cars/car1.jpeg"
+            <img loading="lazy" decoding="async" src="Assets/featured%20cars/car1.jpeg"
               alt="BMW 3 Series">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 255–382 HP | Automatic</p>
@@ -342,7 +336,7 @@
         </div>
         <div class="f-cards-container">
           <div class="featured-cars-card">
-            <img src="Assets/featured%20cars/car%204.jpeg" alt="Mazda CX-5">
+            <img loading="lazy" decoding="async" src="Assets/featured%20cars/car%204.jpeg" alt="Mazda CX-5">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 187–256 HP | Automatic</p>
           </div>
@@ -368,7 +362,7 @@
         </div>
         <div class="f-cards-container">
           <div class="featured-cars-card">
-            <img src="Assets/featured%20cars/car1.webp"
+            <img loading="lazy" decoding="async" src="Assets/featured%20cars/car1.webp"
               alt="Kia Telluride">
             <hr>
             <p class="car-spec">Model: 2024 | 0 mi | 291 HP | Automatic</p>
@@ -382,14 +376,13 @@
         </div>
       </div>
     </div>
-    <div id="brandssection"></div><br><br><br>
-    <br>
-    <!-- NEW BRANDS SECTION -->
+    <div id="brandssection"></div>
+<!-- NEW BRANDS SECTION -->
     <div id="brands-section">
       <div class="brands-header">
         <h5>EXPLORE OUR PARTNERS</h5>
         <h2>TOP BRANDS</h2>
-        <p style="font-weight: 700;">________</p>
+        <p class="section-rule" aria-hidden="true"></p>
       </div>
 
       <div class="brands-container">
@@ -461,7 +454,7 @@
       <div class="testimonials-container">
         <!-- Testimonial 1 -->
         <div class="testimonial">
-          <img src="Assets/clients/360_F_214746128_31JkeaP6rU0NzzzdFC4khGkmqc8noe6h.jpg"
+          <img loading="lazy" decoding="async" src="Assets/clients/360_F_214746128_31JkeaP6rU0NzzzdFC4khGkmqc8noe6h.jpg"
             alt="Liam Carter">
           <h4>Liam Carter</h4>
           <p>"CarVilla made my car-buying experience seamless and enjoyable. Their team was professional, and I found
@@ -491,12 +484,12 @@
         <div class="logos-container"><span class="trusted-name">CARFAX</span><span class="trusted-name">AutoCheck</span><span class="trusted-name">Bosch</span><span class="trusted-name">J.D. Power</span><span class="trusted-name">CarVilla Partners</span>
       </div>
     </div>
-    <footer style="background-color: #2c2e4a; color: white; padding: 40px 0 0 0; font-family: sans-serif; width: 100%;">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; padding: 0 20px;">
+    <footer class="site-footer">
+      <div class="footer-grid">
 
         <!-- Company Info -->
-        <div style="flex: 1; min-width: 200px; margin-bottom: 20px;">
-          <h2 style="color: white; cursor: pointer;">CARVILLA</h2>
+        <div class="footer-col">
+          <h2>CARVILLA</h2>
           <p>Your trusted destination for quality new and used cars, with a focus on reliability, value, and customer
             satisfaction.</p><br>
           <div id="contact-info">
@@ -507,8 +500,8 @@
         </div>
 
         <!-- About Section -->
-        <div class="About-footer" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
-          <h3 style="cursor: pointer;">ABOUT CARVILLA</h3>
+        <div class="footer-col About-footer">
+          <h3>ABOUT CARVILLA</h3>
           <ul>
             <li><a href="#Clients">About Us</a></li>
             <li><a href="#footer1">Career</a></li>
@@ -518,8 +511,8 @@
         </div>
 
         <!-- Top Brands -->
-        <div id="Top-Brands" style="flex: 1; min-width: 150px; margin-bottom: 20px;">
-          <h3 style="cursor: pointer;">TOP BRANDS</h3>
+        <div class="footer-col" id="Top-Brands">
+          <h3>TOP BRANDS</h3>
           <ul>
             <li><a href="#brands-section">BMW</a></li>
             <li><a href="#brands-section">Ferrari</a></li>
@@ -537,28 +530,26 @@
 
         <!-- Newsletter -->
         <div id="News-Letter">
-          <h3 style="cursor: pointer;">NEWS LETTER</h3>
+          <h3>NEWS LETTER</h3>
           <p>Subscribe to get latest news update and informations</p>
-          <form id="newsletter-form"><input type="email" id="newsletter-email" placeholder="Add Email" required>
+          <form id="newsletter-form"><input type="email" id="newsletter-email" placeholder="Add Email" aria-label="Email address" required>
           <button type="submit">Subscribe</button><p id="newsletter-msg" role="status"></p></form>
         </div>
         <br>
 
       </div>
-      <div id="footer1"
-        style="display: flex; gap: 5px; justify-content: flex-end; align-items: center; margin-bottom: 20px;">
-        <a href="https://www.facebook.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">Facebook</a>
-        <a href="https://twitter.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">Twitter</a>
-        <a href="https://www.instagram.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">Instagram</a>
-        <a href="https://www.linkedin.com" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 1px; text-decoration: none; color: inherit;">LinkedIn</a>
+      <div id="footer1" class="footer-social">
+        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
       </div>
 
       <!-- Footer Bottom -->
-      <div
-        style="margin-top: 30px; border-top: 1px solid #444; padding: 20px 20px 0 20px; display: flex; justify-content: center; flex-wrap: wrap;">
+      <div class="footer-bottom">
         <div>
-          <p style="margin: 0;">&copy; 2023 CarVilla. All rights reserved.</p>
-          <p style="margin: 0;">Get your desired car at a reasonable price</p>
+          <p>&copy; 2026 CarVilla. All rights reserved.</p>
+          <p>Get your desired car at a reasonable price</p>
         </div>
 
       </div>
