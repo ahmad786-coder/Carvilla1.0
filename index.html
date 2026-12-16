@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carvilla — Buy &amp; Sell Cars in Pakistan | New &amp; Used Cars</title>
+<meta name="description" content="Carvilla is Pakistan's trusted car dealership. Browse verified new and used cars — Toyota, Honda, Suzuki, Kia, Hyundai and more — with transparent PKR pricing, warranty and financing.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23f59e0b'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%230b1220'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#home" aria-label="Carvilla home"><span class="logo-mark">C</span> Car<span class="accent">villa</span></a>
+  <button id="menuBtn" class="menu-btn" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+  <nav id="navLinks" class="nav-links" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#featured">Featured</a><a href="#cars">Buy a Car</a>
+    <a href="#services">Services</a><a href="#why">Why Carvilla</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    <a class="btn small" href="#cars">Browse Cars</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Pakistan's Trusted Car Dealership</p>
+      <h1>Find Your Perfect Car, <span class="accent">Without the Hassle.</span></h1>
+      <p class="lead">Verified cars, transparent PKR prices, warranty and easy financing — from a Suzuki Alto for the city to a Fortuner for the mountains.</p>
+      <div class="hero-search" role="search">
+        <input id="heroSearch" type="search" placeholder="Search brand, model or city — e.g. Corolla, SUV, Lahore" aria-label="Search cars">
+        <button id="heroSearchBtn" class="btn">Search Cars</button>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>18+</strong><span>Cars in stock</span></li>
+        <li><strong>9</strong><span>Top brands</span></li>
+        <li><strong>12 mo</strong><span>Warranty*</span></li>
+        <li><strong>4.9★</strong><span>Customer rating</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <p class="eyebrow center">What We Offer</p><h2 class="center">Our Services</h2>
+    <div class="grid three">
+      <article class="feature"><div class="icon">🚗</div><h3>Dealership of Cars</h3><p>The largest selection of verified new and used cars with unbeatable, transparent deals — no hidden charges, ever.</p></article>
+      <article class="feature"><div class="icon">🛡️</div><h3>Repair Warranty</h3><p>Enjoy peace of mind with our repair warranty on every certified car — coverage you can actually count on.</p></article>
+      <article class="feature"><div class="icon">📋</div><h3>Insurance &amp; Financing</h3><p>Comprehensive insurance and bank financing arranged in-house, tailored to protect what matters most.</p></article>
+    </div>
+  </section>
+
+  <section id="featured" class="section alt">
+    <p class="eyebrow center">Hand-Picked For You</p><h2 class="center">Featured Cars</h2>
+    <p class="center muted">Our most-loved cars this month — inspected, certified and ready to drive home.</p>
+    <div id="featuredGrid" class="grid cards"></div>
+  </section>
+
+  <section id="cars" class="section">
+    <p class="eyebrow center">Full Inventory</p><h2 class="center">Buy a Car</h2>
+    <form class="filters" id="filterForm" onsubmit="return false" aria-label="Filter cars">
+      <label>Search<input id="searchInput" type="search" placeholder="Brand, model, city…"></label>
+      <label>Brand<select id="brandFilter"></select></label>
+      <label>Body Type<select id="bodyFilter"></select></label>
+      <label>Fuel<select id="fuelFilter"></select></label>
+      <label>Transmission<select id="transFilter"></select></label>
+      <label>Max Price<select id="priceFilter">
+        <option value="">Any price</option><option value="4000000">Up to PKR 40 Lakh</option>
+        <option value="6000000">Up to PKR 60 Lakh</option><option value="9000000">Up to PKR 90 Lakh</option>
+        <option value="12000000">Up to PKR 1.2 Crore</option><option value="20000000">Up to PKR 2 Crore</option>
+      </select></label>
+      <label>Sort By<select id="sortSelect">
+        <option value="featured">Featured first</option><option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option><option value="year-desc">Newest first</option>
+        <option value="mileage-asc">Lowest mileage</option>
+      </select></label>
+      <button type="button" id="resetBtn" class="btn ghost">Reset Filters</button>
+    </form>
+    <p id="resultsCount" class="muted" aria-live="polite"></p>
+    <div id="carsGrid" class="grid cards"></div>
+  </section>
+
+  <section id="why" class="section alt">
+    <p class="eyebrow center">The Carvilla Promise</p><h2 class="center">Why Choose Carvilla?</h2>
+    <div class="grid four">
+      <article class="feature"><div class="icon">✅</div><h3>200-Point Inspection</h3><p>Every car passes a full mechanical, electrical and document check before it is listed.</p></article>
+      <article class="feature"><div class="icon">💰</div><h3>Transparent Pricing</h3><p>The price you see is the price you pay. No hidden fees, no last-minute surprises.</p></article>
+      <article class="feature"><div class="icon">🔁</div><h3>7-Day Exchange</h3><p>Changed your mind? Exchange your car within 7 days, no questions asked.*</p></article>
+      <article class="feature"><div class="icon">🏦</div><h3>Easy Financing</h3><p>Bank financing and insurance arranged in-house with fast, same-day approvals.</p></article>
+    </div>
+    <div class="brands" aria-label="Brands we stock">
+      <span>Toyota</span><span>Honda</span><span>Suzuki</span><span>Kia</span><span>Hyundai</span><span>MG</span><span>Haval</span><span>Changan</span>
+    </div>
+  </section>
+
+  <section id="reviews" class="section">
+    <p class="eyebrow center">Happy Drivers</p><h2 class="center">What Our Customers Say</h2>
+    <div class="grid three">
+      <blockquote class="review"><p class="stars">★★★★★</p><p>“Carvilla made my car-buying experience seamless and enjoyable. Their team was professional, and I found the perfect Corolla within my budget.”</p><footer><span class="avatar">LC</span><div><strong>Liam Carter</strong><small>Lahore · Toyota Corolla</small></div></footer></blockquote>
+      <blockquote class="review"><p class="stars">★★★★★</p><p>“I was impressed by the wide selection of cars and the excellent customer service. Carvilla truly exceeded my expectations.”</p><footer><span class="avatar">SB</span><div><strong>Sophia Bennett</strong><small>Karachi · Kia Sportage</small></div></footer></blockquote>
+      <blockquote class="review"><p class="stars">★★★★★</p><p>“The team at Carvilla helped me find my dream car. Their expertise and dedication made the process stress-free and enjoyable.”</p><footer><span class="avatar">ER</span><div><strong>Ethan Rivera</strong><small>Islamabad · Honda Civic</small></div></footer></blockquote>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt">
+    <p class="eyebrow center">Get In Touch</p><h2 class="center">Contact Us</h2>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h3>Visit Our Showroom</h3>
+        <p>📍 Main Boulevard, Gulberg III, Lahore, Pakistan</p>
+        <p>📞 <a href="tel:+923001234567">+92 300 1234567</a></p>
+        <p>✉️ <a href="mailto:hello@carvilla.example">hello@carvilla.example</a></p>
+        <p>🕘 Mon–Sat: 9:00 AM – 9:00 PM · Sun: 12:00 – 6:00 PM</p>
+        <p class="muted small">*Warranty and exchange terms apply to certified cars. Prices are indicative demo listings in PKR.</p>
+      </div>
+      <form id="contactForm" novalidate>
+        <label>Your Name *<input id="name" name="name" type="text" placeholder="e.g. Ahmad Raza" autocomplete="name"><small class="error" id="err-name"></small></label>
+        <label>Email *<input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email"><small class="error" id="err-email"></small></label>
+        <label>Mobile (optional)<input id="phone" name="phone" type="tel" placeholder="0300 1234567" autocomplete="tel"><small class="error" id="err-phone"></small></label>
+        <label>Message *<textarea id="message" name="message" rows="4" placeholder="Which car are you interested in?"></textarea><small class="error" id="err-message"></small></label>
+        <button type="submit" class="btn">Send Enquiry</button>
+        <p id="formSuccess" class="success" hidden role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div><a class="logo" href="#home"><span class="logo-mark">C</span> Car<span class="accent">villa</span></a>
+      <p class="muted">Verified cars, honest prices and service that keeps you driving — across Pakistan.</p></div>
+    <nav aria-label="Footer"><h4>Quick Links</h4><a href="#featured">Featured Cars</a><a href="#cars">Buy a Car</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+    <div><h4>Popular Brands</h4><p class="muted">Toyota · Honda · Suzuki<br>Kia · Hyundai · MG · Haval</p></div>
+    <div><h4>New Arrivals Newsletter</h4><p class="muted">Be first to see fresh stock and price drops.</p>
+      <form id="newsForm" class="news"><input id="newsEmail" type="email" placeholder="Your email" aria-label="Email for newsletter"><button class="btn small" type="submit">Subscribe</button></form></div>
+  </div>
+  <p class="copyright">© <span id="year">2026</span> Carvilla. All rights reserved. Built with HTML, CSS &amp; JavaScript.</p>
+</footer>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Car details">
+  <div class="modal-box"><button id="modalClose" class="modal-close" aria-label="Close details">✕</button><div id="modalContent"></div></div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+<script src="js/app.js"></script>
+</body>
+</html>
