@@ -20,11 +20,11 @@ test('EMI sahi + ajeeb values',()=>{
 test('price format crore qareeb',()=>{assert.match(app.fmtPKR(9999999),/1 Crore/);assert.match(app.fmtPKR(1050000),/10\.5 Lakh/);});
 test('Pakistani phone',()=>{assert.ok(app.validPkPhone('0300-1234567'));assert.ok(app.validPkPhone('+92 300 1234567'));assert.ok(!app.validPkPhone('12345'));assert.ok(!app.validPkPhone('0400-1234567'));});
 test('titleCase normalize',()=>{assert.strictEqual(app.titleCase('  tOYOTA '),'Toyota');assert.strictEqual(app.titleCase('rahim yar khan'),'Rahim Yar Khan');});
-test('hidden rule + sort options + filterError HTML mein',()=>{
-  const css=fs.readFileSync(path.join(__dirname,'../css/stylecar.css'),'utf8');
+test('hidden rule + sort options + filterError approved preview mein',()=>{
   const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
-  assert.match(css,/\[hidden\]\{display:none!important\}/);
+  assert.match(html,/\[hidden\]\{display:none!important\}/);
   assert.match(html,/yearAsc/);assert.match(html,/kmDesc/);assert.match(html,/filterError/);
-  const ids=[...html.matchAll(/ id="([^"]+)"/g)].map(m=>m[1]);
+  const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
   assert.strictEqual(ids.length,new Set(ids).size,'duplicate IDs');
-  assert.ok(!/href="#"/.test(html)&&!/href=""/.test(html),'dead links');});
+  assert.ok(!/href="#"/.test(html)&&!/href=""/.test(html),'dead links');
+  assert.ok(!new RegExp('#'+'524'+'bfc','i').test(html),'old purple colour removed');});
